@@ -798,7 +798,6 @@
     "action-log-searched-settings",
     "action-log-completed-steps",
     "action-log-picked-model",
-    "action-log-deciding-model",
     "smartwindow-search-loader-text",
     "smartwindow-assistant-citations-more-label"
   ],
@@ -2199,15 +2198,10 @@
     "customize-mode-restore-defaults",
     "customize-mode-menu-and-toolbars-header",
     "customize-mode-overflow-list-title",
-    "customize-mode-uidensity",
     "customize-mode-done",
     "customize-mode-toolbars",
     "customize-mode-titlebar",
-    "customize-mode-uidensity-menu-touch",
-    "customize-mode-uidensity-auto-touch-mode-checkbox",
     "customize-mode-overflow-list-description",
-    "customize-mode-uidensity-menu-normal",
-    "customize-mode-uidensity-menu-compact-unsupported",
     "customize-mode-undo-cmd",
     "customize-mode-uidensity-link",
     "customize-mode-lwthemes-link-2",
@@ -4990,6 +4984,9 @@
     "policy-EnableTrackingProtection",
     "policy-EncryptedMediaExtensions",
     "policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings",
+    "policy-ExtensionInstallAllowlist",
+    "policy-ExtensionInstallBlocklist",
+    "policy-ExtensionInstallForcelist",
     "policy-Extensions",
     "policy-ExtensionSettings",
     "policy-ExtensionUpdate",
@@ -7624,9 +7621,6 @@
     "permission.open-protocol-handler.label",
     "permission.register-protocol-handler.label"
   ],
-  "browser/chrome/browser/uiDensity.properties": [
-    "uiDensity.menuitem-touch.acceltext"
-  ],
   "browser/installer/custom.ftl": [
     "reg-app-desc",
     "brief-app-desc",
@@ -8097,7 +8091,11 @@
     "boxmodel-properties-hide-label",
     "boxmodel-properties-show-label",
     "boxmodel-offset-parent",
-    "boxmodel-offset-parent-title"
+    "boxmodel-offset-parent-title",
+    "boxmodel-dimensions",
+    "boxmodel-size-label",
+    "boxmodel-info-label",
+    "boxmodel-editable-label"
   ],
   "devtools/client/changes.ftl": [
     "changes-no-changes",
@@ -8529,10 +8527,6 @@
     "font-inspector-font-license-info-url",
     "font-inspector-show-full-text"
   ],
-  "devtools/client/har.properties": [
-    "har.responseBodyNotIncluded",
-    "har.requestBodyNotIncluded"
-  ],
   "devtools/client/inspector.ftl": [
     "colorpicker-tooltip-spectrum-dragger-title",
     "colorpicker-tooltip-eyedropper-title",
@@ -8883,7 +8877,9 @@
     "network-request-list-open-in-debugger",
     "network-request-list-open-in-style-editor",
     "network-request-list-start-performance-analysis",
-    "network-request-list-use-as-fetch-in-console"
+    "network-request-list-use-as-fetch-in-console",
+    "network-har-request-bodies-not-included",
+    "network-har-response-bodies-not-included"
   ],
   "devtools/client/netmonitor.properties": [
     "netmonitor.security.state.secure-custom-root",
@@ -9250,11 +9246,11 @@
     "netmonitor.override.disabled",
     "netmonitor.override.enabled"
   ],
-  "devtools/client/network-throttling.properties": [
-    "responsive.noThrottling",
-    "responsive.offline",
-    "throttling.profile.description",
-    "throttling.profile.label"
+  "devtools/client/network-throttling.ftl": [
+    "network-throttling-no-throttling",
+    "network-throttling-offline",
+    "network-throttling-profile-label",
+    "network-throttling-profile-description"
   ],
   "devtools/client/perftools.ftl": [
     "perftools-intro-title",
@@ -9388,12 +9384,6 @@
     "responsive.deviceSettings",
     "responsive.deviceNameAlreadyInUse",
     "responsive.deviceFormUpdate"
-  ],
-  "devtools/client/shared.properties": [
-    "dimensions",
-    "boxModelSize.accessibleLabel",
-    "boxModelInfo.accessibleLabel",
-    "boxModelEditable.accessibleLabel"
   ],
   "devtools/client/sourceeditor.properties": [
     "findCmd.promptMessage",
@@ -9915,9 +9905,6 @@
     "serverReceiveOOBTitle",
     "serverReceiveOOBBody"
   ],
-  "devtools/shared/eyedropper.properties": [
-    "colorValue.copied"
-  ],
   "devtools/shared/highlighters.ftl": [
     "grid-row-column-positions",
     "gridtype-container",
@@ -9931,7 +9918,8 @@
     "remote-node-picker-notice-action-touch",
     "remote-node-picker-notice-hide-button",
     "simple-highlighters-message",
-    "simple-highlighters-settings-button"
+    "simple-highlighters-settings-button",
+    "eyedropper-color-copied"
   ],
   "devtools/shared/screenshot.properties": [
     "screenshotDesc",
@@ -13604,7 +13592,7 @@
     "autofill-delete-payment-method-os-prompt-macos",
     "autofill-delete-payment-method-os-prompt-windows",
     "autofill-delete-payment-method-os-prompt-other",
-    "credit-card-doorhanger-options-button",
+    "credit-card-doorhanger-options-button-2",
     "credit-card-doorhanger-credit-cards-sync-checkbox",
     "credit-card-save-doorhanger-header",
     "credit-card-save-doorhanger-description",
